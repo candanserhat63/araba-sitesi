@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hızlı Teker | İletişim</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html" class="logo">🏎️ Hızlı Teker</a>
+            <ul class="menu">
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="modeller.html">Modeller</a></li>
+                <li><a href="galeri.html">Galeri</a></li>
+                <li><a href="iletisim.html" class="aktif">İletişim</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="sayfa-baslik">
+        <h1>İletişim</h1>
+        <p>Soruların veya önerilerin için bize yaz</p>
+    </section>
+
+    <section class="icerik">
+        <div class="form-kutu">
+            <form name="iletisim" method="POST" data-netlify="true">
+                <label for="ad">Adın Soyadın</label>
+                <input type="text" id="ad" name="ad" placeholder="Adını yaz" required>
+
+                <label for="eposta">E-posta</label>
+                <input type="email" id="eposta" name="eposta" placeholder="ornek@mail.com" required>
+
+                <label for="konu">Konu</label>
+                <select id="konu" name="konu">
+                    <option>Model hakkında soru</option>
+                    <option>Öneri</option>
+                    <option>Diğer</option>
+                </select>
+
+                <label for="mesaj">Mesajın</label>
+                <textarea id="mesaj" name="mesaj" rows="5" placeholder="Mesajını buraya yaz..."></textarea>
+
+                <button type="submit">Gönder</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Hızlı Teker | <a href="index.html">Ana Sayfaya Dön</a></p>
+    </footer>
+
+</body>
+</html>
