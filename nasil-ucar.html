@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Uçak nasıl uçar?</title>
+  <meta name="description" content="Kaldırma kuvveti ve dört temel kuvvet.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="ust">
+    <a class="marka" href="index.html">Kanat</a>
+    <nav aria-label="Ana menü">
+      <a href="index.html">Kalkış</a>
+      <a href="nasil-ucar.html" aria-current="page">Nasıl uçar?</a>
+      <a href="tarihce.html">Tarihçe</a>
+      <a href="ucus.html">Bir uçuş</a>
+    </nav>
+  </header>
+  <main>
+<div class="bas"><h1>Tonlarca metal nasıl havada durur?</h1><p>Hızı ve kanadın açısını değiştir, sarı ok kaldırma kuvvetini göstersin.</p></div>
+<section class="tunel"><svg viewBox="0 0 800 340" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Kanat etrafındaki hava akışı"><path class="hava"/><path class="hava"/><path class="hava"/><path class="hava"/><path class="hava"/><path class="hava"/><path class="hava"/><path class="hava"/><path class="hava"/><g id="kanat"><path d="M270 172Q276 142 340 140Q420 142 520 180Q400 190 310 188Q274 186 270 172Z" fill="#fff"/></g><path id="kaldirma" stroke="#ffc71f" stroke-width="13"/><path id="uc" d="M-22 2L0 -26L22 2Z" fill="#ffc71f"/></svg>
+<div class="kumanda"><label>Hız <output id="hizd"></output><input type="range" id="hiz" min="80" max="350" value="260"></label><label>Kanat açısı <output id="acid"></output><input type="range" id="aci" min="0" max="20" value="6"></label><p id="sonuc" aria-live="polite"></p></div></section>
+<section class="kuvvet"><h2>Dört kuvvet, bir denge</h2><svg viewBox="-60 -90 940 450" role="img" aria-label="Uçağa etki eden dört kuvvet"><g><path d="M70 122L22 18H78L176 116Z" fill="#ffc71f"/><path d="M70 122L48 76H118L176 116Z" fill="#d93a22"/>
+<path d="M330 128L262 62H304L442 124Z" fill="#c4d7e6"/>
+<path d="M40 128Q120 100 230 98H640Q730 98 786 138Q800 150 770 158Q700 178 600 178H250Q130 172 40 128Z" fill="#fff"/>
+<path d="M66 139Q160 146 794 148Q792 154 770 158Q700 178 600 178H250Q140 172 66 139Z" fill="#dbe8f2"/>
+<path d="M694 110Q732 116 752 132H700Q690 124 694 110Z" fill="#0f2f5f"/>
+<g fill="#0f2f5f"><rect x="210" y="118" width="11" height="15" rx="5"/><rect x="233" y="118" width="11" height="15" rx="5"/><rect x="256" y="118" width="11" height="15" rx="5"/><rect x="279" y="118" width="11" height="15" rx="5"/><rect x="302" y="118" width="11" height="15" rx="5"/><rect x="325" y="118" width="11" height="15" rx="5"/><rect x="348" y="118" width="11" height="15" rx="5"/><rect x="371" y="118" width="11" height="15" rx="5"/><rect x="394" y="118" width="11" height="15" rx="5"/><rect x="417" y="118" width="11" height="15" rx="5"/><rect x="440" y="118" width="11" height="15" rx="5"/><rect x="463" y="118" width="11" height="15" rx="5"/><rect x="486" y="118" width="11" height="15" rx="5"/><rect x="509" y="118" width="11" height="15" rx="5"/><rect x="532" y="118" width="11" height="15" rx="5"/><rect x="555" y="118" width="11" height="15" rx="5"/><rect x="578" y="118" width="11" height="15" rx="5"/><rect x="601" y="118" width="11" height="15" rx="5"/><rect x="624" y="118" width="11" height="15" rx="5"/><rect x="647" y="118" width="11" height="15" rx="5"/></g>
+<path d="M128 132L62 152H96L190 138Z" fill="#aac3d6"/>
+<rect x="410" y="180" width="104" height="38" rx="17" fill="#0f2f5f"/><path d="M500 180Q520 199 500 218Q490 199 500 180Z" fill="#ffc71f"/>
+<path d="M470 150L262 248H306L560 160Z" fill="#aac3d6"/><circle class="isik" cx="284" cy="248" r="7" fill="#d93a22"/></g>
+<g font-family="Barlow Condensed" font-weight="700" font-size="38" fill="#0f2f5f" text-anchor="middle">
+<g class="ok" style="--y:-12px"><path d="M400 84V10M378 18L400 -14L422 18Z" stroke="#2c8a4f" stroke-width="12" fill="#2c8a4f"/><text x="400" y="-40">Kaldırma</text></g>
+<g class="ok" style="--y:12px"><path d="M620 190V260M598 252L620 284L642 252Z" stroke="#d93a22" stroke-width="12" fill="#d93a22"/><text x="620" y="335">Ağırlık</text></g>
+<g class="ok" style="--x:12px"><path d="M730 210H800M792 188L824 210L792 232Z" stroke="#2c8a4f" stroke-width="12" fill="#2c8a4f"/><text x="790" y="280">İtki</text></g>
+<g class="ok" style="--x:-12px"><path d="M130 210H50M58 188L26 210L58 232Z" stroke="#d93a22" stroke-width="12" fill="#d93a22"/><text x="80" y="280">Sürükleme</text></g></g></svg>
+<dl><div><dt>Kaldırma</dt><dd>Kanatlar havayı aşağı yönlendirir, karşılığında uçak yukarı itilir.</dd></div><div><dt>Ağırlık</dt><dd>Yer çekimi uçağı, yolcuyu ve yakıtı aşağı çeker.</dd></div><div><dt>İtki</dt><dd>Motorlar havayı geriye iter, uçak ileri gider.</dd></div><div><dt>Sürükleme</dt><dd>Hava direnci uçağı yavaşlatır. Sivri burun ve pürüzsüz gövde onu azaltır.</dd></div></dl></section>
+  </main>
+  <footer class="alt">Bütün uçaklar SVG ile çizildi.</footer>
+  <script src="script.js"></script>
+</body>
+</html>

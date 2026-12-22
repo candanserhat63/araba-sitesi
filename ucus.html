@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bir uçuşun altı aşaması</title>
+  <meta name="description" content="Taksiden inişe bir yolcu uçağının yolculuğu.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="ust">
+    <a class="marka" href="index.html">Kanat</a>
+    <nav aria-label="Ana menü">
+      <a href="index.html">Kalkış</a>
+      <a href="nasil-ucar.html">Nasıl uçar?</a>
+      <a href="tarihce.html">Tarihçe</a>
+      <a href="ucus.html" aria-current="page">Bir uçuş</a>
+    </nav>
+  </header>
+  <main>
+<div class="bas"><h1>Kemerini bağla</h1><p>Aşağı kaydır, uçak rotada ilerlesin. Değerler tipik bir yolcu uçağı için yaklaşıktır.</p></div>
+<div class="harita"><svg viewBox="0 0 800 420" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><rect x="-1200" y="372" width="3200" height="60" fill="#2c8a4f"/><path d="M-1200 372L-900 300L-600 372M80 372L230 262L330 330L430 240L620 372Z" fill="#5aa7d8"/><path d="M20 372H230M640 372H790" stroke="#0f2f5f" stroke-width="14"/><g fill="#fff" opacity=".9"><path transform="translate(160 140) scale(.6)" d="M20 78Q0 76 4 58Q10 42 32 46Q38 14 72 18Q92 -6 124 12Q144 20 146 40Q178 34 190 54Q198 76 176 78Z"/><path transform="translate(560 200) scale(.5)" d="M20 78Q0 76 4 58Q10 42 32 46Q38 14 72 18Q92 -6 124 12Q144 20 146 40Q178 34 190 54Q198 76 176 78Z"/></g>
+<path id="rota" d="M50 350H200C290 350 280 150 390 150H460C580 150 570 350 670 350H750" fill="none" stroke="#0f2f5f" stroke-width="3" stroke-dasharray="3 12" stroke-linecap="round"/><path id="iz" d="M50 350H200C290 350 280 150 390 150H460C580 150 570 350 670 350H750" fill="none" stroke="#fff" stroke-width="5"/><g id="ucak"><g><path d="M-34 -2L-46 -20H-36L-20 -5Z" fill="#d93a22"/><path d="M-42 0Q-28 -8 -10 -8H20Q40 -6 46 1Q40 8 20 8H-12Q-30 8 -42 0Z" fill="#fff" stroke="#0f2f5f" stroke-width="2.5"/><path d="M6 2L-16 24H-6L22 4Z" fill="#ffc71f" stroke="#0f2f5f" stroke-width="2.5" stroke-linejoin="round"/></g></g></svg>
+<div class="gosterge"><div><b id="yuk">0 m</b>yükseklik</div><div><b id="sur">0 km/sa</b>hız</div></div></div>
+<div><section class="asama"><h2>Taksi</h2><p>Uçak kapıdan ayrılır ve kendi motorlarıyla piste yürüme hızına yakın bir tempoda gider.</p></section>
+<section class="asama"><h2>Kalkış</h2><p>Motorlar tam güce yaklaşır. Yeterli hıza gelince pilot burnu kaldırır, tekerlekler yerden kesilir.</p></section>
+<section class="asama"><h2>Tırmanış</h2><p>İniş takımları toplanır. Hava inceldiği için kabin basınçlandırılır, kulakların bu yüzden tıkanır.</p></section>
+<section class="asama"><h2>Seyir</h2><p>Yaklaşık 11.000 metrede hava incedir, direnç azdır, yakıt tasarruf edilir. Dışarısı eksi 50 derece civarındadır.</p></section>
+<section class="asama"><h2>Alçalma</h2><p>Varışa yarım saat kadar kala motor gücü azaltılır ve uçak yavaş yavaş süzülür.</p></section>
+<section class="asama"><h2>İniş</h2><p>Flaplar açılır, tekerlekler piste değer. Kanat frenleri, tekerlek frenleri ve ters itki uçağı durdurur.</p></section>
+</div>
+  </main>
+  <footer class="alt">Bütün uçaklar SVG ile çizildi.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
