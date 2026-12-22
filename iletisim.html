@@ -1,57 +1,36 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hızlı Teker | İletişim</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kanat: İletişim</title>
+  <meta name="description" content="Kanat ekibine mesaj gönder.">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-    <header>
-        <nav>
-            <a href="index.html" class="logo">🏎️ Hızlı Teker</a>
-            <ul class="menu">
-                <li><a href="index.html">Ana Sayfa</a></li>
-                <li><a href="modeller.html">Modeller</a></li>
-                <li><a href="galeri.html">Galeri</a></li>
-                <li><a href="iletisim.html" class="aktif">İletişim</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <section class="sayfa-baslik">
-        <h1>İletişim</h1>
-        <p>Soruların veya önerilerin için bize yaz</p>
-    </section>
-
-    <section class="icerik">
-        <div class="form-kutu">
-            <form name="iletisim" method="POST" data-netlify="true">
-                <label for="ad">Adın Soyadın</label>
-                <input type="text" id="ad" name="ad" placeholder="Adını yaz" required>
-
-                <label for="eposta">E-posta</label>
-                <input type="email" id="eposta" name="eposta" placeholder="ornek@mail.com" required>
-
-                <label for="konu">Konu</label>
-                <select id="konu" name="konu">
-                    <option>Model hakkında soru</option>
-                    <option>Öneri</option>
-                    <option>Diğer</option>
-                </select>
-
-                <label for="mesaj">Mesajın</label>
-                <textarea id="mesaj" name="mesaj" rows="5" placeholder="Mesajını buraya yaz..."></textarea>
-
-                <button type="submit">Gönder</button>
-            </form>
-        </div>
-    </section>
-
-    <footer>
-        <p>&copy; 2026 Hızlı Teker | <a href="index.html">Ana Sayfaya Dön</a></p>
-    </footer>
-
+  <header class="ust">
+    <a class="marka" href="index.html">Kanat</a>
+    <nav aria-label="Ana menü">
+      <a href="index.html">Kalkış</a>
+      <a href="nasil-ucar.html">Nasıl uçar?</a>
+      <a href="tarihce.html">Tarihçe</a>
+      <a href="ucus.html">Bir uçuş</a>
+      <a href="iletisim.html" aria-current="page">İletişim</a>
+    </nav>
+  </header>
+  <main>
+<div class="bas"><h1>Kuleye mesaj gönder</h1><p>Sen yazdıkça biniş kartın dolsun.</p></div>
+<section class="kule"><form name="iletisim" method="POST" data-netlify="true" netlify-honeypot="bos">
+<input type="hidden" name="form-name" value="iletisim"><p hidden><label>Boş bırak <input name="bos"></label></p>
+<label>Adın<input name="ad" autocomplete="name" maxlength="40" required></label>
+<label>E-posta<input name="eposta" type="email" autocomplete="email" required></label>
+<label>Konu<select name="konu"><option>Uçaklar hakkında soru</option><option>Site hakkında öneri</option><option>Diğer</option></select></label>
+<label>Mesajın<textarea name="mesaj" rows="5" maxlength="1000" required></textarea></label>
+<button class="dugme">Mesajı gönder</button><p id="sonuc2" role="status"></p></form>
+<div><div class="kart" aria-hidden="true"><header>Biniş kartı</header><dl><div class="tam"><dt>Yolcu</dt><dd id="k-ad"></dd></div><div class="tam"><dt>Konu</dt><dd id="k-konu"></dd></div><div><dt>Kapı</dt><dd>4</dd></div><div><dt>Tarih</dt><dd id="k-tarih"></dd></div><div class="tam"><dt>Mesaj</dt><dd class="uzun" id="k-mesaj"></dd></div></dl><div class="barkod"></div></div>
+<p class="bilgi">Kanat bir okul projesidir. Mesajlar siteyi hazırlayan öğrenciye ulaşır.</p></div></section>
+  </main>
+  <footer class="alt">Bütün uçaklar SVG ile çizildi.</footer>
+  <script src="script.js"></script>
 </body>
 </html>

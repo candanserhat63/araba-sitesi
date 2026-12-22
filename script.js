@@ -77,3 +77,30 @@ if (rota) {
   };
   addEventListener('scroll', git, {passive: true}); addEventListener('resize', git); git();
 }
+
+// İletişim: biniş kartı yazdıkça dolar, gönderilince kâğıt uçak havalanır
+const form = $('form');
+if (form) {
+  const yenile = () => {
+    $('#k-ad').textContent = form.ad.value || 'Adın burada';
+    $('#k-konu').textContent = form.konu.value; $('#k-mesaj').textContent = form.mesaj.value || 'Mesajın burada görünecek.';
+  };
+  const kutla = () => {
+    const r = form.querySelector('button').getBoundingClientRect();
+    document.body.insertAdjacentHTML('beforeend', `<svg class="kagit" style="left:${r.left}px;top:${r.top - 40}px" viewBox="0 0 90 70"><path d="M2 34L88 4L58 64L36 44Z" fill="#fff" stroke="#0f2f5f" stroke-width="3" stroke-linejoin="round"/><path d="M88 4L36 44V66L46 53" fill="#ffc71f" stroke="#0f2f5f" stroke-width="3" stroke-linejoin="round"/></svg>`);
+    const k = document.body.lastElementChild; k.onanimationend = () => k.remove();
+  };
+  $('#k-tarih').textContent = new Date().toLocaleDateString('tr-TR', {day: 'numeric', month: 'long'});
+  form.oninput = yenile; yenile();
+  form.onsubmit = async e => {
+    e.preventDefault(); const dugme = form.querySelector('button'), soz = $('#sonuc2');
+    dugme.disabled = true; soz.textContent = 'Gönderiliyor…';
+    try {
+      // Netlify Forms: site yayındayken mesajlar Netlify panelindeki Forms bölümüne düşer
+      const y = await fetch('/', {method: 'POST', headers: {'Content-Type': 'application/x-www-form-urlencoded'}, body: new URLSearchParams(new FormData(form)).toString()});
+      if (!y.ok) throw 0;
+      soz.textContent = 'Mesajın gönderildi, teşekkürler.'; kutla(); form.reset(); yenile();
+    } catch { soz.textContent = 'Mesaj gönderilemedi. Form, site Netlify’da yayınlanıp form algılama açılınca çalışır.'; }
+    dugme.disabled = false;
+  };
+}

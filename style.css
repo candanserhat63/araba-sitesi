@@ -96,6 +96,30 @@ input[type=range]{width:100%;height:44px;accent-color:var(--sari)}
 .asama{min-height:42svh;padding:2.2rem clamp(1rem,4vw,3rem);background:var(--acik)}
 .asama p{max-width:36rem;margin-top:.7rem}
 .asama:last-child{min-height:calc(48svh - 92px)}
+@media(max-width:849px){.kule>div{order:-1}}
+@media(max-width:480px){.ust{padding-inline:.7rem}nav{gap:0}nav a{font-size:.97rem;padding:.4rem .42rem}}
+
+/* İletişim: yazdıkça dolan biniş kartı */
+form{display:grid;gap:1rem}
+form label{font-weight:600;display:grid;gap:.35rem}
+form input,form select,form textarea{width:100%;font:inherit;font-weight:400;color:var(--lacivert);background:#fff;border:2px solid var(--lacivert);border-radius:0;padding:.8rem;min-height:50px}
+form textarea{resize:vertical}
+form .dugme{border:0;justify-self:start}
+form .dugme:disabled{opacity:.6}
+#sonuc2{min-height:1.7em;font-weight:600}
+.kule{background:var(--acik);padding:2.5rem clamp(1rem,4vw,3rem) 4rem;display:grid;gap:2.5rem 4rem}
+.kart{background:#fff;display:grid;grid-template-columns:1fr 92px;align-self:start;position:relative;animation:basim 1.1s cubic-bezier(.2,.8,.3,1) both}
+@keyframes basim{from{clip-path:inset(0 0 100% 0);transform:translateY(-20px)}to{clip-path:inset(0)}}
+.kart header{grid-column:1/-1;background:var(--lacivert);color:var(--sari);font:700 1.6rem 'Barlow Condensed';padding:.5rem 1.1rem}
+.kart dl{padding:1.1rem;display:grid;grid-template-columns:1fr 1fr;gap:.9rem;min-width:0}
+.kart dt{font-size:.92rem}.kart dd{font:700 1.55rem/1.1 'Barlow Condensed';overflow-wrap:anywhere}
+.kart .tam{grid-column:1/-1}
+.kart dd.uzun{font:400 1rem/1.45 Barlow;max-height:5.8em;overflow:hidden}
+.barkod{margin:1.1rem 1.1rem 1.1rem 0;border-left:3px dashed var(--gok);background:repeating-linear-gradient(var(--lacivert) 0 3px,#fff 3px 5px,var(--lacivert) 5px 6px,#fff 6px 10px) right/52px 100% no-repeat}
+.bilgi{margin-top:1.8rem;max-width:34rem}
+.kagit{position:fixed;z-index:60;width:90px;pointer-events:none;animation:kagit 1.9s cubic-bezier(.5,0,.7,.6) forwards}
+@keyframes kagit{0%{transform:scale(0)}18%{transform:scale(1)}45%{transform:translate(18vw,8vh) rotate(8deg)}100%{transform:translate(115vw,-75vh) rotate(-24deg)}}
+@media(min-width:850px){.kule{grid-template-columns:1fr 1fr}}
 
 /* Hareket istemeyen ziyaretçiler için animasyonları kapat */
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
